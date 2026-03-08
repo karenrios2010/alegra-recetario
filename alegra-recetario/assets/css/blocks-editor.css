@@ -1,0 +1,91 @@
+/**
+ * Estilos para los bloques en el editor de Gutenberg
+ * Hace que las previews se vean lo más parecido al frontend
+ */
+
+.alegra-block-preview {
+    border: 1px dashed #ddd;
+    border-radius: 8px;
+    padding: 0;
+    background: #fafafa;
+    overflow: hidden;
+}
+
+/* Evitar que los links funcionen en el editor */
+.alegra-block-preview a {
+    pointer-events: none;
+}
+
+/* Fix: las secciones no van full-width dentro del editor */
+.alegra-block-preview .ar-hero,
+.alegra-block-preview .ar-categories-section,
+.alegra-block-preview .ar-featured,
+.alegra-block-preview .ar-carousel-section,
+.alegra-block-preview .ar-grid-section,
+.alegra-block-preview .ar-latest,
+.alegra-block-preview .ar-newsletter,
+.alegra-block-preview .ar-recent-section {
+    width: 100% !important;
+    left: auto !important;
+    transform: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    position: relative !important;
+}
+
+/* Hero */
+.alegra-block-preview .ar-hero-bg {
+    height: 350px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.alegra-block-preview .ar-hero-thumbs {
+    margin-top: -40px;
+}
+
+/* Grid */
+.alegra-block-preview .ar-grid--3 {
+    grid-template-columns: repeat(3, 1fr) !important;
+}
+
+.alegra-block-preview .ar-grid--4 {
+    grid-template-columns: repeat(3, 1fr) !important;
+}
+
+/* Featured */
+.alegra-block-preview .ar-featured-grid {
+    height: 350px !important;
+}
+
+/* Carousel */
+.alegra-block-preview .ar-carousel-track {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+}
+
+.alegra-block-preview .ar-carousel-card {
+    min-width: 200px !important;
+    width: 200px !important;
+}
+
+/* Newsletter */
+.alegra-block-preview .ar-newsletter-input,
+.alegra-block-preview .ar-newsletter-btn {
+    pointer-events: none;
+}
+
+/* Recent + Sidebar */
+.alegra-block-preview .ar-recent-layout {
+    gap: 24px !important;
+}
+
+.alegra-block-preview .ar-recent-card {
+    grid-template-columns: 200px 1fr !important;
+}
+
+/* Categories */
+.alegra-block-preview .ar-category-img {
+    width: 70px !important;
+    height: 70px !important;
+}

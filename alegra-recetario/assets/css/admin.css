@@ -1,0 +1,126 @@
+/**
+ * Estilos del panel de administración para Recetas
+ */
+
+.alegra-sortable-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.alegra-repeater-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+    background: #fff;
+}
+
+.alegra-repeater-item:hover {
+    background: #f9f9f9;
+}
+
+.alegra-drag-handle {
+    cursor: grab;
+    color: #ccc;
+    flex-shrink: 0;
+}
+
+.alegra-drag-handle:active {
+    cursor: grabbing;
+}
+
+.alegra-repeater-item input,
+.alegra-repeater-item textarea {
+    flex: 1;
+}
+
+.alegra-repeater-item textarea {
+    resize: vertical;
+    min-height: 50px;
+}
+
+.step-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    background: #D4A574;
+    color: #fff;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.alegra-remove-item {
+    flex-shrink: 0;
+    color: #cc0000 !important;
+    border-color: #cc0000 !important;
+}
+
+.alegra-remove-item:hover {
+    background: #cc0000 !important;
+    color: #fff !important;
+}
+
+/* Gallery */
+.alegra-gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.alegra-gallery-item {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #e0e0e0;
+}
+
+.alegra-gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.alegra-gallery-remove {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    background: rgba(204, 0, 0, 0.85);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 14px;
+    line-height: 24px;
+    text-align: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.alegra-gallery-remove:hover {
+    background: #cc0000;
+}
+
+#add-ingredient,
+#add-step,
+#add-gallery-images {
+    margin-top: 8px;
+}
+
+#add-ingredient .dashicons,
+#add-step .dashicons,
+#add-gallery-images .dashicons {
+    vertical-align: middle;
+    margin-right: 4px;
+    font-size: 16px;
+    line-height: inherit;
+}
